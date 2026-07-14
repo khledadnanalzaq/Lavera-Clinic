@@ -1,0 +1,125 @@
+{
+  "header": {
+    "home": "Home",
+    "services": "Services",
+    "doctors": "Our Doctors",
+    "branches": "Branches",
+    "contact": "Contact",
+    "bookAppointment": "Book Appointment"
+  },
+  "hero": {
+    "title": "Dermatology - Cosmetics - Laser",
+    "subtitle": "Everything for Your Beauty Under One Roof",
+    "description": "We offer the latest cosmetic and therapeutic technologies by a select group of consultants and specialized doctors in Riyadh",
+    "cta": "Book Your Appointment Now"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "Lavera Clinics is your premier destination for skincare and beauty in Riyadh. We combine global expertise with modern technologies to provide the best dermatology, cosmetic, and laser services. Our medical team includes internationally certified consultants and specialists, committed to the highest quality and safety standards for stunning results and a unique experience."
+  },
+  "services": {
+    "title": "Our Services",
+    "items": [
+      {
+        "title": "Dermatology",
+        "description": "Diagnosis and treatment of all skin conditions, acne, pigmentation, and scars with the latest treatment protocols"
+      },
+      {
+        "title": "Cosmetics",
+        "description": "Botox and filler injections, facelifts, cosmetic threads, and body contouring safely and professionally"
+      },
+      {
+        "title": "Laser",
+        "description": "Laser hair removal, skin whitening, scar treatment, and skin rejuvenation with advanced laser technology"
+      }
+    ]
+  },
+  "whyUs": {
+    "title": "Why Lavera?",
+    "items": [
+      {
+        "title": "Modern & Safe Equipment",
+        "description": "We use the latest globally certified medical technologies to ensure the best results with the highest safety standards"
+      },
+      {
+        "title": "Complete Privacy",
+        "description": "We care about our patients' privacy and provide a safe and comfortable environment suitable for all family members"
+      },
+      {
+        "title": "Certified Doctors",
+        "description": "A medical team of consultants and specialists with international certifications and extensive experience"
+      },
+      {
+        "title": "Flexible Payment Plans",
+        "description": "We offer packages and payment plans suitable for everyone to make our cosmetic services accessible to all"
+      }
+    ]
+  },
+  "branches": {
+    "title": "Our Branches",
+    "items": [
+      {
+        "name": "Yarmouk Branch",
+        "address": "Yarmouk District, Al Sahaba Street, Riyadh",
+        "phone": "011 234 5679",
+        "mapUrl": "https://maps.google.com/?q=Yarmouk+Riyadh"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "items": [
+      {
+        "name": "Sarah Abdullah",
+        "text": "Amazing experience at Lavera Clinics. The results exceeded my expectations and the medical team is very professional. I highly recommend them.",
+        "rating": 5
+      },
+      {
+        "name": "Nora Ahmed",
+        "text": "I had laser sessions with them and the results are excellent. The place is clean and the staff are very polite and respectful.",
+        "rating": 5
+      },
+      {
+        "name": "Hind Mohammed",
+        "text": "One of the best cosmetic clinics in Riyadh. The customer care is exceptional and the prices are very reasonable.",
+        "rating": 5
+      },
+      {
+        "name": "Reem Khaled",
+        "text": "A cooperative team with clear expertise. They made us feel comfortable and confident from the first visit. Thank you Lavera.",
+        "rating": 5
+      }
+    ]
+  },
+  "appointment": {
+    "title": "Book an Appointment",
+    "description": "Fill out the form and our team will contact you to confirm your appointment as soon as possible",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "phoneLabel": "Phone Number",
+    "phonePlaceholder": "05xxxxxxxx",
+    "serviceLabel": "Service Required",
+    "servicePlaceholder": "Select service",
+    "serviceOptions": {
+      "dermatology": "Dermatology",
+      "cosmetics": "Cosmetics",
+      "laser": "Laser",
+      "consultation": "Consultation"
+    },
+    "branchLabel": "Branch",
+    "branchPlaceholder": "Select branch",
+    "branchOptions": {
+      "yarmouk": "Yarmouk"
+    },
+    "submit": "Submit Request"
+  },
+  "footer": {
+    "description": "Your premier destination for skincare and beauty in Riyadh",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved to Lavera Clinics",
+    "phone": "011 234 5678",
+    "email": "info@laveraclinic.sa"
+  }
+}

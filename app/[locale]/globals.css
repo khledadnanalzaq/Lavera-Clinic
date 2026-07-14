@@ -1,0 +1,217 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #B08D4F;
+  --color-primary-light: #D4AF37;
+  --color-primary-dark: #8B6F3A;
+  --color-cream: #F7F3EC;
+  --color-cream-dark: #EDE6D8;
+  --color-text: #2B2620;
+  --color-text-light: #6B6258;
+}
+
+:root {
+  --primary: #B08D4F;
+  --primary-light: #D4AF37;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html[dir="rtl"] {
+  font-family: var(--font-almarai), "Almarai", sans-serif;
+}
+
+html[dir="ltr"] {
+  font-family: var(--font-inter), "Inter", sans-serif;
+}
+
+body {
+  color: var(--color-text);
+  background-color: white;
+}
+
+.font-heading-ar {
+  font-family: var(--font-almarai), "Almarai", sans-serif;
+}
+
+.font-heading-en {
+  font-family: var(--font-playfair), "Playfair Display", serif;
+}
+
+.hero-fixed-bg {
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .hero-fixed-bg {
+    background-attachment: scroll;
+  }
+}
+
+.branch-parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .branch-parallax {
+    background-attachment: scroll;
+  }
+}
+
+.shine-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-button::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.15) 50%,
+    transparent 70%
+  );
+  transform: translateX(-100%) rotate(25deg);
+  transition: transform 0.6s ease;
+}
+
+.shine-button:hover::after {
+  transform: translateX(100%) rotate(25deg);
+}
+
+.img-hover-brighten {
+  overflow: hidden;
+  transform-origin: center;
+}
+
+.img-hover-brighten img,
+.img-hover-brighten svg {
+  filter: brightness(1);
+  transition: filter 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+.img-hover-brighten:hover img,
+.img-hover-brighten:hover svg {
+  filter: brightness(1.1);
+  transform: scale(1.03);
+}
+
+.img-hover-brighten .overlay {
+  opacity: 0.2;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.img-hover-brighten:hover .overlay {
+  opacity: 0;
+}
+
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.spotlight-card::before {
+  content: '';
+  position: absolute;
+  top: var(--mouse-y, 50%);
+  left: var(--mouse-x, 50%);
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.12) 0%, transparent 70%);
+  transition: width 0.3s ease, height 0.3s ease;
+  pointer-events: none;
+}
+
+.spotlight-card:hover::before {
+  width: 500px;
+  height: 500px;
+}
+
+@keyframes slider-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+  50% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+}
+
+.slider-handle-pulse {
+  animation: slider-pulse 2s ease-in-out infinite;
+}
+
+.service-card .icon-wrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid var(--color-primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  background-color: transparent;
+  transition: all 0.4s ease-in-out;
+}
+
+.service-card .main-icon {
+  width: 40px;
+  height: 40px;
+  fill: var(--color-primary);
+  stroke: var(--color-primary);
+  transition: all 0.4s ease-in-out;
+}
+
+.service-card:hover .icon-wrapper {
+  background-color: var(--color-primary-light);
+  transform: translateY(-5px);
+  border-color: transparent;
+}
+
+.service-card:hover .main-icon {
+  fill: #ffffff;
+  stroke: #ffffff;
+}
+
+.service-card .main-icon-text {
+  color: var(--color-primary);
+  transition: all 0.4s ease-in-out;
+}
+
+.service-card:hover .main-icon-text {
+  color: #ffffff;
+}
+
+.at-animation-image-style-1 {
+  position: relative;
+  overflow: hidden;
+}
+
+.at-animation-image-style-1::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 0%;
+  left: 50%;
+  top: 50%;
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%) rotate(-45deg);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.at-animation-image-style-1:hover::after {
+  height: 250%;
+  transition: 600ms linear;
+  background-color: transparent;
+}
